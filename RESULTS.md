@@ -8,7 +8,7 @@ This document provides a concise, verified summary of benchmark performance, abl
 
 | Evaluation | Matches | Record (W–L–D) | Win Rate (Decisive) | Win Rate (Overall) | Legality Errors | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Official Ladder Benchmark** | 20 | **14–6–0** | **70.0%** | **70.0%** | **0** | **FROZEN CHAMPION** |
+| **Controlled Local Paired Evaluation** | 20 | **14–6–0** | **70.0%** [48.1%, 85.5%] | **70.0%** | **0** | **Validated Production Baseline** |
 | **Sol Eclipse (Hilda 3150)** | 400 | **67–49–284** | **57.76%** | 16.75% | **0** | Secondary (Memetic) |
 | **Control Self-Play Baseline** | 200 | **99–101–0** | **49.5%** | 49.5% | **0** | Unbiased Control |
 
