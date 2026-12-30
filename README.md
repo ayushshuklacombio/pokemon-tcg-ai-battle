@@ -10,6 +10,8 @@
 
 **Autonomous decision agents and empirical validation framework developed for [The Pokémon Company - PTCG AI Battle Challenge Simulation](https://www.kaggle.com/competitions/pokemon-tcg-ai-battle) on Kaggle.**
 
+**Author:** **Ayush Shukla** · 📧 [ayushshuklaivyleague@gmail.com](mailto:ayushshuklaivyleague@gmail.com) | 🆔 **ORCID:** [0009-0003-8207-4226](https://orcid.org/0009-0003-8207-4226)
+
 [What I Built](#-what-i-built) • [What I Learned](#-what-i-learned) • [Results](#-benchmark-results) • [Quickstart](#-quickstart--reproduction) • [Architecture](#-system-architecture) • [Ablations](#-key-ablation-findings)
 
 </div>
