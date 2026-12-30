@@ -1,7 +1,7 @@
 # Final Promotion-Readiness Audit: LEAN `H_HILDA`
 
 ## 1. Candidate Specification
-- **Target File**: [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py)
+- **Target File**: [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py)
 - **Proposed Delta**: Single parameter adjustment in `WEIGHTS` genome:
   ```python
   "hilda": 3000  # Baseline
@@ -67,8 +67,8 @@ Across all local head-to-head benchmarks against the frozen Sol Eclipse baseline
 ---
 
 ## 5. Current Production State
-- [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remains **100% UNMODIFIED and FROZEN**.
-- [`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py) remains **100% UNMODIFIED and FROZEN**.
+- [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remains **100% UNMODIFIED and FROZEN**.
+- [`main.py`](main.py) remains **100% UNMODIFIED and FROZEN**.
 
 ---
 

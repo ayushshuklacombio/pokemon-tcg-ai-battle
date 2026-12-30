@@ -8,16 +8,16 @@
 ## 1. Absolute Preservation State
 
 All files and artifacts are fully preserved and validated:
-- ✅ **Production Control Baseline**: [`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py) (MIKE V4 Champion, 14/20 = 70% benchmark, 49.50% self-play baseline).
-- ✅ **Production Notebook**: [`submission_notebook.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/submission_notebook.ipynb) (Frozen, no changes or submissions made).
-- ✅ **P0–P6 Evaluation Suite**: [`ptcg_head_to_head_results.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/ptcg_head_to_head_results.md), [`ptcg_ablation_results.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/ptcg_ablation_results.md).
-- ✅ **P7 & P8 Telemetry**: [`P7_all_components_results.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/P7_all_components_results.md), [`P7_component_interactions.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/P7_component_interactions.csv).
-- ✅ **V4 6,482-Decision State Corpus**: [`v4_state_corpus.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/v4_state_corpus.csv), [`v4_error_discovery.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/v4_error_discovery.md).
-- ✅ **P9 Findings (H1 & H2 Inactive)**: [`p9_h1_results.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/p9_h1_results.md), [`p9_h2_results.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/p9_h2_results.md), [`p9_hypothesis_validation.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/p9_hypothesis_validation.md).
+- ✅ **Production Control Baseline**: [`main.py`](main.py) (MIKE V4 Champion, 14/20 = 70% benchmark, 49.50% self-play baseline).
+- ✅ **Production Notebook**: [`submission_notebook.ipynb`](submission_notebook.ipynb) (Frozen, no changes or submissions made).
+- ✅ **P0–P6 Evaluation Suite**: [`ptcg_head_to_head_results.md`](ptcg_head_to_head_results.md), [`ptcg_ablation_results.md`](ptcg_ablation_results.md).
+- ✅ **P7 & P8 Telemetry**: [`P7_all_components_results.md`](P7_all_components_results.md), [`P7_component_interactions.csv`](P7_component_interactions.csv).
+- ✅ **V4 6,482-Decision State Corpus**: [`v4_state_corpus.csv`](v4_state_corpus.csv), [`v4_error_discovery.md`](v4_error_discovery.md).
+- ✅ **P9 Findings (H1 & H2 Inactive)**: [`p9_h1_results.md`](p9_h1_results.md), [`p9_h2_results.md`](p9_h2_results.md), [`p9_hypothesis_validation.md`](p9_hypothesis_validation.md).
   - *Structural Finding*: V4 already assigns playing Basic Pokémon Tier 2 ($50,000$). The deck search cards (`Mega Signal` & `Cyrano`) are legally restricted to Mega Abomasnow ex, making basic search physically impossible via `TO_HAND`.
-- ✅ **Energy Attachment Audit**: [`energy_attachment_analysis.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/energy_attachment_analysis.md), [`energy_attachment_counterfactuals.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/energy_attachment_counterfactuals.csv), [`energy_attachment_hypotheses.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/energy_attachment_hypotheses.md).
+- ✅ **Energy Attachment Audit**: [`energy_attachment_analysis.md`](energy_attachment_analysis.md), [`energy_attachment_counterfactuals.csv`](energy_attachment_counterfactuals.csv), [`energy_attachment_hypotheses.md`](energy_attachment_hypotheses.md).
   - *Finding*: 97.0% of attachments are Active $<3\text{E}$ (mandatory ramp); true over-saturation is $<0.17\%$ of states (rejected as a high-frequency target).
-- ✅ **Discard Resource Audit**: [`discard_energy_analysis.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/discard_energy_analysis.md), [`discard_energy_counterfactuals.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/discard_energy_counterfactuals.csv), [`discard_failure_clusters.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/discard_failure_clusters.md), [`discard_hypotheses.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/discard_hypotheses.md).
+- ✅ **Discard Resource Audit**: [`discard_energy_analysis.md`](discard_energy_analysis.md), [`discard_energy_counterfactuals.csv`](discard_energy_counterfactuals.csv), [`discard_failure_clusters.md`](discard_failure_clusters.md), [`discard_hypotheses.md`](discard_hypotheses.md).
 
 ---
 

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pokemon TCG AI Battle: Competitive Autonomous Agent and Empirical Validation Framework"
+message: "If you use this codebase or evaluation suite, please cite this repository."
+type: software
+authors:
+  - family-names: Shukla
+    given-names: Ayush
+    email: ayushshuklaivyleague@gmail.com
+    orcid: "https://orcid.org/0009-0003-8207-4226"
+repository-code: "https://github.com/ayushshuklacombio/pokemon-tcg-ai-battle"
+url: "https://github.com/ayushshuklacombio/pokemon-tcg-ai-battle"
+license: MIT
+date-released: "2026-11-22"
+keywords:
+  - game-ai
+  - pokemon-tcg
+  - heuristic-search
+  - autonomous-agents
+  - kaggle

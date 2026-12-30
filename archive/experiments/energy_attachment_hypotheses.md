@@ -1,7 +1,7 @@
 
 # Energy Attachment Hypotheses & Research Synthesis
 
-This document synthesizes the empirical findings from [`energy_attachment_analysis.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/energy_attachment_analysis.md), [`energy_attachment_counterfactuals.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/energy_attachment_counterfactuals.csv), and [`energy_attachment_failure_clusters.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/energy_attachment_failure_clusters.md).
+This document synthesizes the empirical findings from [`energy_attachment_analysis.md`](energy_attachment_analysis.md), [`energy_attachment_counterfactuals.csv`](energy_attachment_counterfactuals.csv), and [`energy_attachment_failure_clusters.md`](energy_attachment_failure_clusters.md).
 
 ---
 
@@ -30,5 +30,5 @@ This document synthesizes the empirical findings from [`energy_attachment_analys
 
 ## 3. Invariants & Governance
 
-- Production code ([`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py)) and baseline notebooks remain **100% frozen**.
+- Production code ([`main.py`](main.py)) and baseline notebooks remain **100% frozen**.
 - No P10 model will be implemented targeting energy attachment without empirical justification.

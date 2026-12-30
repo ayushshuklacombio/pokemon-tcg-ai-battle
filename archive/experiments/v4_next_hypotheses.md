@@ -47,5 +47,5 @@ Rather than attempting to solve unavailable-card states, the new research phase 
 
 ## 4. Governance & Anti-Regression Rules
 
-- Production code ([`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py)) and baseline notebooks remain **strictly frozen**.
+- Production code ([`main.py`](main.py)) and baseline notebooks remain **strictly frozen**.
 - No heuristic scoring changes will be introduced until a concrete, statistically verified decision failure is proven.

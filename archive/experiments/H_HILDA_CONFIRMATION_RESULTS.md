@@ -73,6 +73,6 @@ Candidate (`Hilda` = 3150) searches deterministically for 2 specific combo piece
 ---
 
 ## 6. Telemetry Files
-- Batch 1 Telemetry: [`h_hilda_decision_audit.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_decision_audit.csv)
-- Batch 2 Confirmation Telemetry: [`h_hilda_confirmation_decision_audit.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_confirmation_decision_audit.csv)
-- Production baseline [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remains **FROZEN and UNMODIFIED**.
+- Batch 1 Telemetry: [`h_hilda_decision_audit.csv`](h_hilda_decision_audit.csv)
+- Batch 2 Confirmation Telemetry: [`h_hilda_confirmation_decision_audit.csv`](h_hilda_confirmation_decision_audit.csv)
+- Production baseline [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remains **FROZEN and UNMODIFIED**.

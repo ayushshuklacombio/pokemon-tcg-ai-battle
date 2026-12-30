@@ -24,7 +24,7 @@ This document records the empirical results of **Phase 2: P9-H2 (State-Adaptive 
 
 ## 2. Fundamental Structural Discovery: Deck Architecture & Search Constraints
 
-Investigating the 60-card champion deck list ([`deck.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/deck.csv)) and card metadata revealed the exact reason why H2 produced zero overrides across all 51 empty-bench search prompts:
+Investigating the 60-card champion deck list ([`deck.csv`](deck.csv)) and card metadata revealed the exact reason why H2 produced zero overrides across all 51 empty-bench search prompts:
 
 ### Champion Deck Composition:
 | Card ID | Card Name | Card Type | Stage / Subtype | Deck Count |
@@ -60,4 +60,4 @@ Investigating the 60-card champion deck list ([`deck.csv`](file:///c:/Users/ayus
 2. **Why V4 is Champion**:
    - V4 maximizes the draw-engine efficiency (Lillie / Waitress) and leverages Mega Signal / Cyrano to reliably build a 350 HP Mega Abomasnow ex.
    - Whenever Basic Pokémon are drawn, V4 deploys them immediately to the bench (Tier 2, score 50,000).
-3. **Final Ruling**: **Preserve Frozen MIKE V4 ([`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py)) as the definitive, unbeatable champion production agent.**
+3. **Final Ruling**: **Preserve Frozen MIKE V4 ([`main.py`](main.py)) as the definitive, unbeatable champion production agent.**

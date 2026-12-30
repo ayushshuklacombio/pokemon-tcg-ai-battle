@@ -8,8 +8,8 @@
 - **Decisive Win Rate**: **47.89% (34W / 37L, $N=71$)**, 95% Wilson CI: **[36.68%, 59.31%]**.
 - **Override Games Record**: **23W – 19L – 99D (54.76% decisive WR)** across 141 override games.
 - **Determination**: **RECOVERED TO STATISTICAL PARITY** (Category 2 / Inconclusive Margin vs Control).
-- **Telemetry File**: [`hybrid_stage4_decision_audit.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/hybrid_stage4_decision_audit.csv) (14,650 records).
-- **Audit File**: [`HYBRID_STAGE4_INTEGRATION_AUDIT.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/HYBRID_STAGE4_INTEGRATION_AUDIT.md).
+- **Telemetry File**: [`hybrid_stage4_decision_audit.csv`](hybrid_stage4_decision_audit.csv) (14,650 records).
+- **Audit File**: [`HYBRID_STAGE4_INTEGRATION_AUDIT.md`](HYBRID_STAGE4_INTEGRATION_AUDIT.md).
 
 ---
 
@@ -79,6 +79,6 @@
 
 ## 6. Current Status & Protocol Adherence
 
-- Production [`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py) remains **100% FROZEN**.
-- Production [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remains **100% FROZEN**.
+- Production [`main.py`](main.py) remains **100% FROZEN**.
+- Production [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remains **100% FROZEN**.
 - No automatic promotion or Kaggle submission has occurred.

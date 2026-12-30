@@ -19,7 +19,7 @@ global advantage into a targeted, high-confidence improvement.
 | **Unique Games Containing Inversions** | **273** of 400 |
 | **Inversion Rate** | 1.53% of all decisions |
 | **Features Extracted Per Inversion** | 28 board-state variables |
-| **Telemetry Files** | [`h_hilda_inversion_outcomes.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_inversion_outcomes.csv) (442 rows), [`h_hilda_state_clusters.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_state_clusters.csv) (46 clusters) |
+| **Telemetry Files** | [`h_hilda_inversion_outcomes.csv`](h_hilda_inversion_outcomes.csv) (442 rows), [`h_hilda_state_clusters.csv`](h_hilda_state_clusters.csv) (46 clusters) |
 
 ---
 
@@ -146,7 +146,7 @@ When choosing between Dawn and Hilda in MAIN context:
 
 - **Does not implement** the conditional policy.
 - **Does not tune** `hilda` further.
-- **Does not modify** production [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) (remains FROZEN).
+- **Does not modify** production [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) (remains FROZEN).
 - **Does not combine** this with any other weight change.
 - **Does not submit** to Kaggle.
 
@@ -156,6 +156,6 @@ When choosing between Dawn and Hilda in MAIN context:
 
 | File | Description |
 | :--- | :--- |
-| [`h_hilda_inversion_outcomes.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_inversion_outcomes.csv) | 442-row per-inversion feature table with 28 board-state columns |
-| [`h_hilda_state_clusters.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_state_clusters.csv) | 46-row cluster summary with decisive WR and Wilson CIs |
-| [`analyze_h_hilda_states.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/analyze_h_hilda_states.py) | Analysis script (reproducible) |
+| [`h_hilda_inversion_outcomes.csv`](h_hilda_inversion_outcomes.csv) | 442-row per-inversion feature table with 28 board-state columns |
+| [`h_hilda_state_clusters.csv`](h_hilda_state_clusters.csv) | 46-row cluster summary with decisive WR and Wilson CIs |
+| [`analyze_h_hilda_states.py`](analyze_h_hilda_states.py) | Analysis script (reproducible) |

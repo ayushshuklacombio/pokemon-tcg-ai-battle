@@ -92,5 +92,5 @@ Yes. The V4 selection contract is an outer identity filter that clamps out-of-bo
 ---
 
 ## 6. Files Produced
-- [`HYBRID_STAGE4_FORENSICS.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/HYBRID_STAGE4_FORENSICS.md) (This Report)
-- [`hybrid_stage4_search_diff.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/hybrid_stage4_search_diff.csv) (1,423-row state-by-state trace dataset)
+- [`HYBRID_STAGE4_FORENSICS.md`](HYBRID_STAGE4_FORENSICS.md) (This Report)
+- [`hybrid_stage4_search_diff.csv`](hybrid_stage4_search_diff.csv) (1,423-row state-by-state trace dataset)

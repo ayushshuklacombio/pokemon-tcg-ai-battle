@@ -7,7 +7,7 @@
 - **Match Record**: **11W – 112L – 77D** (5.50% Candidate aggregate WR, 56.00% Control aggregate WR, 38.50% Draw rate).
 - **Decisive Win Rate**: **8.94% (11W / 112L, $N=123$)**, 95% Wilson CI: **[5.07%, 15.31%]**.
 - **Determination**: **SEVERE REGRESSION** against the frozen Sol Eclipse Control.
-- **Telemetry File**: [`hybrid_stage3_decision_audit.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/hybrid_stage3_decision_audit.csv) (14,520 records).
+- **Telemetry File**: [`hybrid_stage3_decision_audit.csv`](hybrid_stage3_decision_audit.csv) (14,520 records).
 
 ---
 
@@ -74,4 +74,4 @@
 - **Recommendation**:
   - `HYBRID_STAGE_3` (Search=OFF) is **REJECTED** as a standalone competitive model.
   - To achieve parity or superiority over Sol Eclipse, the hybrid architecture **must incorporate Layer 5 (Context-Gated Selective Search) and Layer 6 (Confidence-Gated Overrides)**.
-  - Production files [`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py) and [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remain **100% FROZEN and UNTOUCHED**.
+  - Production files [`main.py`](main.py) and [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remain **100% FROZEN and UNTOUCHED**.

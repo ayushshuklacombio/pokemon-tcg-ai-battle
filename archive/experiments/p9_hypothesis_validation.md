@@ -1,6 +1,6 @@
 # P9 Hypothesis Validation & Next Experimental Roadmap
 
-This document synthesizes the findings from `fc01_counterfactual_analysis.md`, `fc02_search_analysis.md`, and the 5,112-row dataset [`p9_legal_counterfactuals.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/p9_legal_counterfactuals.csv).
+This document synthesizes the findings from `fc01_counterfactual_analysis.md`, `fc02_search_analysis.md`, and the 5,112-row dataset [`p9_legal_counterfactuals.csv`](p9_legal_counterfactuals.csv).
 
 ---
 
@@ -37,5 +37,5 @@ In accordance with the experimental design protocol, candidate mechanisms will n
 
 ## 3. Invariant & Promotion Governance
 
-- Production code ([`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py)) and baseline notebooks remain **100% frozen**.
+- Production code ([`main.py`](main.py)) and baseline notebooks remain **100% frozen**.
 - Promotion threshold: $\text{CI}_{\text{lower}} > 50.0\%$ under 200+ balanced games with zero contract errors.

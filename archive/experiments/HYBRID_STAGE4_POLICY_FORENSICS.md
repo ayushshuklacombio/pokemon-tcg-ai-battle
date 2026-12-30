@@ -94,5 +94,5 @@ The 213 `Dawn → Hilda` inversions partition cleanly by board state (Alakazam e
 ---
 
 ## 8. Files Produced
-- [`HYBRID_STAGE4_POLICY_FORENSICS.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/HYBRID_STAGE4_POLICY_FORENSICS.md) (This Report)
-- [`hybrid_stage4_policy_diff.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/hybrid_stage4_policy_diff.csv) (74 unique divergence classes ranked by count and win rate)
+- [`HYBRID_STAGE4_POLICY_FORENSICS.md`](HYBRID_STAGE4_POLICY_FORENSICS.md) (This Report)
+- [`hybrid_stage4_policy_diff.csv`](hybrid_stage4_policy_diff.csv) (74 unique divergence classes ranked by count and win rate)

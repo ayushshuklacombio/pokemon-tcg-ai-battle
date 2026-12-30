@@ -2,7 +2,7 @@
 
 **Document Timestamp**: 2026-08-30  
 **Status**: **V4 HEURISTIC RESEARCH BRANCH OFFICIALLY CLOSED**  
-**Production Control**: [`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py) (MIKE V4 Champion) & [`submission_notebook.ipynb`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/submission_notebook.ipynb) are **FROZEN**.
+**Production Control**: [`main.py`](main.py) (MIKE V4 Champion) & [`submission_notebook.ipynb`](submission_notebook.ipynb) are **FROZEN**.
 
 ---
 
@@ -32,5 +32,5 @@
 ## Summary Statement
 *"Within the tested CABT simulator, this specific 60-card deck, and the audited decision domains, no experimentally validated improvement over frozen V4 has been established."*
 
-- **Production Policy**: [`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py) (MIKE V4 Champion) remains **FROZEN**.
+- **Production Policy**: [`main.py`](main.py) (MIKE V4 Champion) remains **FROZEN**.
 - **Execution Status**: V4 heuristic branch is **TERMINATED**.

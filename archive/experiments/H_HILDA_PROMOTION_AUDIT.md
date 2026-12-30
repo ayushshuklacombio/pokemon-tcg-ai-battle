@@ -2,9 +2,9 @@
 
 ## 1. Executive Summary
 - **Candidate Hypothesis**: `H_HILDA` (`WEIGHTS["hilda"]: 3000 → 3150`)
-- **Status of Production Artifact**: [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remains **FROZEN and UNMODIFIED**.
-- **Backup Created**: [`backup_codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/backup_codex_sol_eclipse_alakazam.py) (verified exact match to production).
-- **Candidate File**: [`candidate_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/candidate_sol_eclipse_alakazam.py).
+- **Status of Production Artifact**: [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remains **FROZEN and UNMODIFIED**.
+- **Backup Created**: [`backup_codex_sol_eclipse_alakazam.py`](backup_codex_sol_eclipse_alakazam.py) (verified exact match to production).
+- **Candidate File**: [`candidate_sol_eclipse_alakazam.py`](candidate_sol_eclipse_alakazam.py).
 - **Verification Result**: **ALL 8 INVARIANTS PASSED — ZERO REGRESSION ERRORS**.
 - **Promotion Status**: **READY FOR MANUAL PROMOTION** (Pending explicit user approval).
 
@@ -64,14 +64,14 @@
 ## 5. File Inventory
 
 ### Files Modified / Created for Candidate Audit
-- [`backup_codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/backup_codex_sol_eclipse_alakazam.py) (Frozen production backup)
-- [`candidate_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/candidate_sol_eclipse_alakazam.py) (Proposed candidate file with `hilda = 3150`)
-- [`verify_h_hilda_promotion.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/verify_h_hilda_promotion.py) (Automated verification & regression runner)
-- [`H_HILDA_PROMOTION_AUDIT.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/H_HILDA_PROMOTION_AUDIT.md) (This audit report)
+- [`backup_codex_sol_eclipse_alakazam.py`](backup_codex_sol_eclipse_alakazam.py) (Frozen production backup)
+- [`candidate_sol_eclipse_alakazam.py`](candidate_sol_eclipse_alakazam.py) (Proposed candidate file with `hilda = 3150`)
+- [`verify_h_hilda_promotion.py`](verify_h_hilda_promotion.py) (Automated verification & regression runner)
+- [`H_HILDA_PROMOTION_AUDIT.md`](H_HILDA_PROMOTION_AUDIT.md) (This audit report)
 
 ### Files NOT Modified (Frozen)
-- [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) (**100% UNMODIFIED & FROZEN**)
-- [`deck.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/deck.csv) (Unmodified)
+- [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) (**100% UNMODIFIED & FROZEN**)
+- [`deck.csv`](deck.csv) (Unmodified)
 - All simulator core files under `cg/` (Unmodified)
 
 ---

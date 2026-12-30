@@ -66,5 +66,5 @@ Partitioning the 126 matches where the first divergence was `PLAY(Dawn) → PLAY
 ---
 
 ## 6. Artifacts Produced
-- [`HYBRID_PAIRED_STATE_ANALYSIS.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/HYBRID_PAIRED_STATE_ANALYSIS.md) (This Report)
-- [`hybrid_paired_state_results.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/hybrid_paired_state_results.csv) (200 matched trajectory records)
+- [`HYBRID_PAIRED_STATE_ANALYSIS.md`](HYBRID_PAIRED_STATE_ANALYSIS.md) (This Report)
+- [`hybrid_paired_state_results.csv`](hybrid_paired_state_results.csv) (200 matched trajectory records)

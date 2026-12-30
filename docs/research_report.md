@@ -35,7 +35,7 @@ As a result, **the V4 heuristic research branch is officially CLOSED**. `main.py
 - **P5 & P6 (Cross-Validation)**: Confirmed V4 scoring is robust against heuristic perturbations.
 
 ### Phase 2: P7–P8 Telemetry & 6,482-Decision State Corpus
-- Compiled 6,482 decision states across 300 complete matches ([`v4_state_corpus.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/v4_state_corpus.csv)).
+- Compiled 6,482 decision states across 300 complete matches ([`v4_state_corpus.csv`](v4_state_corpus.csv)).
 - Identified error clusters: bench starvation, search target ambiguity, discard sacrificing, and energy over-saturation.
 
 ### Phase 3: P9 Hypotheses (Bench Anchoring & Search)

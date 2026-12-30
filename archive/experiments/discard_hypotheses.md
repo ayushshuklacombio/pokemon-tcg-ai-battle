@@ -1,7 +1,7 @@
 
 # `DISCARD_ENERGY` Strategic Hypotheses & Research Synthesis
 
-This document formalizes the strategic hypotheses for optimizing discard resource management based on the findings in [`discard_energy_analysis.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/discard_energy_analysis.md) and [`discard_failure_clusters.md`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/discard_failure_clusters.md).
+This document formalizes the strategic hypotheses for optimizing discard resource management based on the findings in [`discard_energy_analysis.md`](discard_energy_analysis.md) and [`discard_failure_clusters.md`](discard_failure_clusters.md).
 
 ---
 
@@ -21,5 +21,5 @@ This document formalizes the strategic hypotheses for optimizing discard resourc
 
 ## 2. Invariants & Governance
 
-- Production code ([`main.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/main.py)) and baseline notebooks remain **100% frozen**.
+- Production code ([`main.py`](main.py)) and baseline notebooks remain **100% frozen**.
 - No policy implementation will be committed without prior user approval and rigorous 200-game controlled testing against frozen V4.

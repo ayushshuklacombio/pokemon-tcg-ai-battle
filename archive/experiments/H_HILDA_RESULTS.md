@@ -68,5 +68,5 @@ In matches where the `H_HILDA` weight change actually inverted decisions from `D
 ---
 
 ## 5. Artifact Verification
-- Full decision-by-decision telemetry logged to [`h_hilda_decision_audit.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_decision_audit.csv).
-- Production codebase [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remains **FROZEN and UNTOUCHED**.
+- Full decision-by-decision telemetry logged to [`h_hilda_decision_audit.csv`](h_hilda_decision_audit.csv).
+- Production codebase [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remains **FROZEN and UNTOUCHED**.

@@ -9,7 +9,7 @@
 - **Match Record**: **31W – 28L – 141D** (15.50% Candidate aggregate WR, 14.00% Control aggregate WR, 70.50% Draw rate).
 - **Decisive Win Rate**: **52.54% (31W / 28L, $N=59$)**, 95% Wilson CI: **[40.04%, 64.73%]**.
 - **Override Games Record**: **6W – 6L – 66D (50.00% decisive WR)** across 78 override games.
-- **Telemetry File**: [`h_hilda_conditional_audit.csv`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/h_hilda_conditional_audit.csv) (14,932 records).
+- **Telemetry File**: [`h_hilda_conditional_audit.csv`](h_hilda_conditional_audit.csv) (14,932 records).
 
 ---
 
@@ -88,4 +88,4 @@
 
 4. **Recommendation**:
    - Under Occam's razor and the strict project protocol (preferring pure genome weight modifications over ad-hoc heuristic code modifications), the **pure genome parameter change `WEIGHTS["hilda"]: 3000 → 3150` (`Global H_HILDA`) remains the optimal, cleanest promotion candidate**.
-   - Production [`codex_sol_eclipse_alakazam.py`](file:///c:/Users/ayush/OneDrive/Desktop/POKEMON/codex_sol_eclipse_alakazam.py) remains **FROZEN and UNTOUCHED**.
+   - Production [`codex_sol_eclipse_alakazam.py`](codex_sol_eclipse_alakazam.py) remains **FROZEN and UNTOUCHED**.
